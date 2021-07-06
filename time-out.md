@@ -5,7 +5,7 @@
 
 `$ netstat -n | awk '/^tcp/ {++S[$NF]} END {for(a in S) print a, S[a]}'`
 
-返回结果一般如下：
+> 返回结果一般如下：
     CLOSED：无连接是活动的或正在进行
     LISTEN：服务器在等待进入呼叫
     SYN_RECV：一个连接请求已经到达，等待确认
